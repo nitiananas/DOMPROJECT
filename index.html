@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>E Commerce</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <main>
+        <nav>
+            <h1>E-COMM</h1>
+            <div class="nav-actions">
+                <button id="create-product-btn">Create Product</button>
+                <button id="theme-toggle">Theme</button>
+            </div>
+        </nav>
+        <div id="product-list">
+
+        </div>
+        <div id="product-modal" class="hidden">
+            <div class="modal-content">
+                <h2>Create Product</h2>
+                <form id="product-form">
+                   <!-- Product Name -->                   
+                    <input
+                        type="text"
+                        name="productName"
+                        placeholder="Enter Product Name"
+                        required
+                    >
+                    <!-- Product Price -->
+                    <input
+                        type="number"
+                        name="price"
+                        placeholder="Enter Price"
+                        required
+                    >
+                    <!-- Product Image -->
+                    <input
+                        type="url"
+                        name="imageUrl"
+                        placeholder="Enter Image URL"
+                        required
+                    >
+                    <!-- Product Description -->
+                    <textarea
+                        name="description"
+                        rows="4"
+                        placeholder="Enter Product Description"
+                        required
+                    ></textarea>
+                    <!-- Category -->
+                    <select name="category" required>
+                        <option value="">
+                            Select Category
+                        </option>
+                        <option value="Electronics">
+                            Electronics
+                        </option>
+                        <option value="Fashion">
+                            Fashion
+                        </option>
+                        <option value="Books">
+                            Books
+                        </option>
+                        <option value="Home">
+                            Home
+                        </option>
+                    </select>
+                    <!-- Action Buttons -->
+                    <div class="form-actions">
+                        <button
+                            type="submit"
+                            id="save-product-btn"
+                        >
+                            Save Product
+                        </button>
+                        <button
+                            type="button"
+                            id="cancel-product-btn"
+                        >
+                            Cancel
+                        </button>
+                    </div>
+                </form>
+            </div>
+        </div>
+    </main>
+    
+    <script src="./script.js"></script>
+</body>
+</html>
